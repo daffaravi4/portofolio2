@@ -69,6 +69,14 @@ const certificates = [
     image: "/assets/lanyard/certificates/financial_literacy.png",
     credential: "",
   },
+  {
+    title: "Belajar Strategi Pengembangan Diri",
+    provider: "Dicoding Indonesia",
+    category: "Self Development / Pengembangan Diri",
+    year: "2026",
+    image: "/assets/lanyard/certificates/pengembangan_diri.png",
+    credential: "",
+  },
 ];
 
 export default function Certificates() {
