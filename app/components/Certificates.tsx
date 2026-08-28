@@ -77,6 +77,22 @@ const certificates = [
     image: "/assets/lanyard/certificates/pengembangan_diri.png",
     credential: "",
   },
+  {
+    title: "Memulai Pemrograman Dengan C",
+    provider: "Dicoding Indonesia",
+    category: "Programming",
+    year: "2026",
+    image: "/assets/lanyard/certificates/pemrograman_dengan_C.png",
+    credential: "",
+  },
+  {
+    title: "Memulai Pemrograman Dengan java",
+    provider: "Dicoding Indonesia",
+    category: "Programming",
+    year: "2026",
+    image: "/assets/lanyard/certificates/pemrograman_dengan_java.png",
+    credential: "",
+  },
 ];
 
 export default function Certificates() {
