@@ -21,9 +21,9 @@ interface ShapeGridProps {
 const ShapeGrid: React.FC<ShapeGridProps> = ({
   direction = 'right',
   speed = 1,
-  borderColor = '#999',
+  borderColor = 'rgb(81, 142, 255)',
   squareSize = 40,
-  hoverFillColor = '#222',
+  hoverFillColor = '#0072f5',
   shape = 'square',
   hoverTrailAmount = 0
 }) => {
@@ -217,7 +217,7 @@ const ShapeGrid: React.FC<ShapeGridProps> = ({
         Math.sqrt(canvas.width ** 2 + canvas.height ** 2) / 2
       );
       gradient.addColorStop(0, 'rgba(0, 0, 0, 0)');
-      gradient.addColorStop(1, '#120F17');
+      gradient.addColorStop(1, '#000000');
 
       ctx.fillStyle = gradient;
       ctx.fillRect(0, 0, canvas.width, canvas.height);

@@ -130,7 +130,7 @@ const FOLD_TEXT_STYLES = `.fold-text {
 `;
 
 const FoldText = ({
-  text = 'DAFFA', onComplete,
+  text = 'WELCOME TO MY PORTFOLIO', onComplete,
   splitBy = 'line',
   hinge = 'top',
   duration = 0.65,

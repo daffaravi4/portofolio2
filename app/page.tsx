@@ -15,7 +15,8 @@ import Certificates from "./components/Certificates";
 import Contact from "./components/Contact";
 import Projects from "./components/Projects";
 import dynamic from "next/dynamic";
-import Beams from "./components/Beams";
+// import Beams from "./components/Beams";
+
 
 const FoldText = dynamic(() => import("./components/FoldText"), {
   ssr: false,
@@ -30,7 +31,7 @@ const foldCompletedRef = useRef(false);
     <>
      {/* BEAMS BACKGROUND */}
 <div className="fixed inset-0 -z-20">
-  <Beams />
+  <ShapeGrid />
 </div>
   
 {/* FOLD TEXT INTRO */}
@@ -88,13 +89,13 @@ const foldCompletedRef = useRef(false);
           
             
 
-              <div className="flex items-center gap-3 mb-6" >
+             <div className="relative -top-14 flex items-center gap-3 mb-6">
               <h1 className="text-2xl text-white" >I`m Ready For </h1>
       
               <RotatingText 
               
-               texts={['Web Development', 'UI/UX Design', 'Artificial Intelligence', 'Software Development']}
-  mainClassName={`${michroma.className} px-2 sm:px-2 md:px-3 bg-[#696969] text-white overflow-hidden py-0.5 sm:py-1 justify-center rounded-lg text-xl sm:text-2xl font-bold inline-flex`}
+               texts={['Web Development', 'UI/UX Design', 'AI Development', 'Software Development']}
+  mainClassName={`${michroma.className} px-2 sm:px-2 md:px-3 bg-[#] text-white overflow-hidden py-0.5 sm:py-1 justify-center rounded-lg text-xl sm:text-2xl font-bold inline-flex`}
   staggerFrom="last"
   initial={{ y: "100%" }}
   animate={{ y: 0 }}
@@ -110,10 +111,10 @@ const foldCompletedRef = useRef(false);
             </div>
 
             <div>
-              <div className="flex flex-col items-start">
+              <div className="relative -top-14 flex flex-col items-start">
  <SplitText
   text="Hello, I'm DAFFA RAVI FERDIANSYAH"
-  className={`${michroma.className} text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-left text-[#FFFFFF] leading-[1.15] lg:leading-tight break-words`}
+  className={`${michroma.className} text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-left text-[#b8c4d9] leading-[1.15] lg:leading-tight break-words`}
   delay={50}
   duration={1.25}
   ease="power3.out"
@@ -127,7 +128,7 @@ const foldCompletedRef = useRef(false);
 
   <SplitText
     text="Informatics Student"
-    className="mt-6 text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold text-left text-[#D1D5DB] mb-6 leading-tight"
+    className="mt-6 text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold text-left text-[#f5f7ff] mb-6 leading-tight"
     delay={50}
     duration={1.25}
     ease="power3.out"
@@ -141,13 +142,13 @@ const foldCompletedRef = useRef(false);
 </div>
             </div>
 
-            <div>
+            <div className="relative -top-14">
               <BlurText
   text="Passionate Informatics Student focused on building responsive, scalable, and user-friendly web applications using React, Next.js, Laravel, and Python. Always eager to learn and create impactful digital solutions."
   delay={50}
   animateBy="words"
   direction="top"
-  className={`${inter.className} text-base text-[#A1A1A1] sm:text-lg md:text-xl lg:text-2xl leading-7 md:leading-9 mb-8`}
+  className={`${inter.className} text-base text-[#b8c4d9] sm:text-lg md:text-xl lg:text-2xl leading-7 md:leading-9 mb-8`}
 />
 
 <div className="flex flex-wrap items-center gap-4">
@@ -232,7 +233,7 @@ const foldCompletedRef = useRef(false);
 
           <div>
             <h3 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white">
-              2+
+              10+
             </h3>
             <p className="text-gray-500 mt-2">
               Certificates
