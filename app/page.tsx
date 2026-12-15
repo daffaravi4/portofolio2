@@ -15,7 +15,6 @@ import Certificates from "./components/Certificates";
 import Contact from "./components/Contact";
 import Projects from "./components/Projects";
 import dynamic from "next/dynamic";
-// import Beams from "./components/Beams";
 
 
 const FoldText = dynamic(() => import("./components/FoldText"), {
